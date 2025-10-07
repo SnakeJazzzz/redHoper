@@ -1,0 +1,12 @@
+RESULTADOS DEL EXPERIMENTO
+============================================================
+
+Capacidad de Red Hopfield vs Tamaño de Matriz
+
+5×5: 3 patrones (Ratio: 0.1200, Neuronas: 25)
+10×10: 3 patrones (Ratio: 0.0300, Neuronas: 100)
+15×15: 2 patrones (Ratio: 0.0089, Neuronas: 225)
+20×20: 2 patrones (Ratio: 0.0050, Neuronas: 400)
+
+Ratio promedio: 0.0410
+Fórmula empírica: Capacidad ≈ 0.0410 × N
